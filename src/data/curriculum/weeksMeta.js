@@ -1,0 +1,42 @@
+export const WEEKS_META = [
+  {
+    week: 1,
+    title: 'JavaScript Core Fundamentals',
+    subtitle: 'Variables, control flow, functions, arrays, objects, closures, OOP, and modern ES6+ modules.',
+    days: [1, 2, 3, 4, 5, 6, 7],
+    color: 'purple',
+    capstoneProject: 'Expense Tracker (OOP + Modules + LocalStorage)',
+  },
+  {
+    week: 2,
+    title: 'DOM, Asynchronous JavaScript & Tools',
+    subtitle: 'DOM manipulation, event delegation, Event Loop, Promises, Fetch API, storage, and DevTools.',
+    days: [8, 9, 10, 11, 12, 13, 14],
+    color: 'blue',
+    capstoneProject: 'Weather & Movie Explorer (Async/Await + Debounce + Favorites)',
+  },
+  {
+    week: 3,
+    title: 'React Fundamentals',
+    subtitle: 'JSX, components, props, state, lists, useEffect lifecycle, custom hooks, React Router & forms.',
+    days: [15, 16, 17, 18, 19, 20, 21],
+    color: 'success',
+    capstoneProject: 'Movie Explorer / Notes SPA (Router + Hooks + LocalStorage)',
+  },
+  {
+    week: 4,
+    title: 'Advanced React & Real-Time Applications',
+    subtitle: 'Context, useReducer, TanStack Query, performance, WebSockets, chat simulation, testing & Kanban.',
+    days: [22, 23, 24, 25, 26, 27, 28, 29, 30],
+    color: 'warning',
+    capstoneProject: 'Collaborative Kanban Board (Drag & Drop + Simulated Live Sync)',
+  },
+  {
+    week: 5,
+    title: 'Optional Advanced Track (Days 31–40)',
+    subtitle: 'Advanced JS, React architecture, TypeScript, testing, performance audits & mock interviews.',
+    days: [31, 32, 33, 34, 35, 36, 37, 38, 39, 40],
+    color: 'purple',
+    capstoneProject: 'Portfolio Review, Performance Audit & Mock Interview Readiness',
+  },
+];
